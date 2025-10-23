@@ -1,4 +1,3 @@
-# Identity & Profiles
 
 Blog + CMS full‑stack com Next.js, Node e PostgreSQL
 
